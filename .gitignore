@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Generated vector database
+vectorstore/
+
+# Private PDF documents
+data/*
+!data/.gitkeep
+
+# Editor and OS files
+.vscode/
+.DS_Store
